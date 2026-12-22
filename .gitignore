@@ -1,0 +1,40 @@
+
+# Gradle
+.gradle/
+build/
+
+# IDE - Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# IDE - IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+application-local.yml
+
+# Temporary files
+*.tmp
+*.bak
+
+# Eclipse compiled output
+/bin/

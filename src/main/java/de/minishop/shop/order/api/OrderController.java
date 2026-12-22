@@ -1,0 +1,31 @@
+
+package de.minishop.shop.order.api;
+
+import de.minishop.shop.order.application.OrderService;
+import de.minishop.shop.order.domain.Order;
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/orders")
+public class OrderController {
+
+    private final OrderService orderService;
+
+    public OrderController(OrderService orderService) {
+        this.orderService = orderService;
+    }
+
+    @PostMapping("/checkout")
+    public ResponseEntity<OrderResponse> checkout(
+            @Valid @RequestBody CheckoutRequest request
+    ) {
+        Order order = orderService.placeOrder(request);
+
+        return ResponseEntity
+                .status(HttpStatus.CREATED)
+                .body(OrderResponse.from(order));
+    }
+}
