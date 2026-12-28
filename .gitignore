@@ -38,3 +38,5 @@ application-local.yml
 
 # Eclipse compiled output
 /bin/
+
+.sonar/

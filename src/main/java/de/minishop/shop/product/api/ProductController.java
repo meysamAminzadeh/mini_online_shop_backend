@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.CrossOrigin;
 import de.minishop.shop.product.application.ProductService;
 
 @CrossOrigin(
-	    origins = "https://localhost:8080"
+	    origins = "http://localhost:4200"
 	)
 @RestController
 @RequestMapping("/api/products")
